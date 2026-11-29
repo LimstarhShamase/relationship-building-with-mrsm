@@ -134,6 +134,7 @@
         <a href="#checkin" class="hover:text-terracotta transition-colors" data-i18n="navCheckin">30-Sec Check-In</a>
         <a href="#services" class="hover:text-terracotta transition-colors" data-i18n="navServices">Services</a>
         <a href="#gallery" class="hover:text-terracotta transition-colors" data-i18n="navGallery">Gallery</a>
+        <a href="#faq" class="hover:text-terracotta transition-colors" data-i18n="navFaq">FAQ</a>
         <a href="#contact" class="hover:text-terracotta transition-colors" data-i18n="navContact">Contact</a>
       </nav>
 
@@ -173,6 +174,7 @@
       <a href="#checkin" class="mobile-nav-link block py-2 font-medium text-charcoal hover:text-terracotta" data-i18n="navCheckin">30-Sec Check-In</a>
       <a href="#services" class="mobile-nav-link block py-2 font-medium text-charcoal hover:text-terracotta" data-i18n="navServices">Services</a>
       <a href="#gallery" class="mobile-nav-link block py-2 font-medium text-charcoal hover:text-terracotta" data-i18n="navGallery">Gallery</a>
+      <a href="#faq" class="mobile-nav-link block py-2 font-medium text-charcoal hover:text-terracotta" data-i18n="navFaq">FAQ</a>
       <a href="#contact" class="mobile-nav-link block py-2 font-medium text-charcoal hover:text-terracotta" data-i18n="navContact">Contact</a>
       <button type="button" onclick="openBookingModal(); document.getElementById('mobileMenu').classList.add('hidden');" class="w-full mt-2 py-3 rounded-full bg-terracotta text-cream text-xs font-bold uppercase tracking-wider">
         <span data-i18n="navCta">Book a Session</span>
@@ -227,7 +229,7 @@
           <span>•</span>
           <span data-i18n="trustLang">isiZulu &amp; English Sessions</span>
           <span>•</span>
-          <span data-i18n="trustMode">In-Person (PMB) &amp; Online</span>
+          <span data-i18n="trustMode">In-Person (Claridge, PMB) &amp; Online</span>
         </div>
       </div>
 
@@ -771,6 +773,69 @@
   </section>
 
   <!-- =========================================================
+       7B. FREQUENTLY ASKED QUESTIONS (BILINGUAL ACCORDION)
+  ========================================================== -->
+  <section id="faq" class="py-16 md:py-20 bg-cream">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-xl mx-auto mb-9">
+        <span class="text-xs font-bold uppercase tracking-widest text-terracotta" data-i18n="faqEyebrow">Good to Know</span>
+        <h2 class="mt-2 font-serif text-3xl sm:text-4xl font-semibold text-charcoal" data-i18n="faqTitle">
+          Frequently Asked Questions
+        </h2>
+        <p class="mt-2 text-sm text-muted" data-i18n="faqSub">
+          Everything you need to know before reserving your session with Mrs M.
+        </p>
+      </div>
+
+      <div class="space-y-3" id="faqContainer">
+        <!-- FAQ 1 -->
+        <details class="group rounded-2xl bg-white border border-charcoal/10 p-5 shadow-2xs open:border-terracotta/40 transition-colors">
+          <summary class="flex items-center justify-between gap-4 font-serif text-base sm:text-lg font-semibold text-charcoal cursor-pointer list-none">
+            <span data-i18n="faq1Q">How does the booking &amp; deposit process work?</span>
+            <span class="w-7 h-7 rounded-full bg-creamDark text-terracotta flex items-center justify-center text-sm font-bold shrink-0 group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-charcoal/10 text-sm text-muted leading-relaxed" data-i18n="faq1A">
+            Select your preferred date and 1-hour time slot online to place a temporary hold on the calendar. WhatsApp will open directly to Mrs M with your details so she can share her deposit instructions. Once your deposit reflects, she confirms your booking and sends your official confirmation.
+          </p>
+        </details>
+
+        <!-- FAQ 2 -->
+        <details class="group rounded-2xl bg-white border border-charcoal/10 p-5 shadow-2xs open:border-terracotta/40 transition-colors">
+          <summary class="flex items-center justify-between gap-4 font-serif text-base sm:text-lg font-semibold text-charcoal cursor-pointer list-none">
+            <span data-i18n="faq2Q">Are sessions available both in-person and online?</span>
+            <span class="w-7 h-7 rounded-full bg-creamDark text-terracotta flex items-center justify-center text-sm font-bold shrink-0 group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-charcoal/10 text-sm text-muted leading-relaxed" data-i18n="faq2A">
+            Yes. In-person sessions are held in a calm, private setting in Claridge, Pietermaritzburg (New Development). If you live elsewhere in South Africa or abroad, virtual sessions are conducted via WhatsApp Video, Zoom, or Microsoft Teams.
+          </p>
+        </details>
+
+        <!-- FAQ 3 -->
+        <details class="group rounded-2xl bg-white border border-charcoal/10 p-5 shadow-2xs open:border-terracotta/40 transition-colors">
+          <summary class="flex items-center justify-between gap-4 font-serif text-base sm:text-lg font-semibold text-charcoal cursor-pointer list-none">
+            <span data-i18n="faq3Q">Can I come alone first if my partner is hesitant?</span>
+            <span class="w-7 h-7 rounded-full bg-creamDark text-terracotta flex items-center justify-center text-sm font-bold shrink-0 group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-charcoal/10 text-sm text-muted leading-relaxed" data-i18n="faq3A">
+            Absolutely. Many clients start with a Solo Session to gain personal clarity, heal from emotional strain, or learn healthier communication strategies before inviting their partner into a Couple Session.
+          </p>
+        </details>
+
+        <!-- FAQ 4 -->
+        <details class="group rounded-2xl bg-white border border-charcoal/10 p-5 shadow-2xs open:border-terracotta/40 transition-colors">
+          <summary class="flex items-center justify-between gap-4 font-serif text-base sm:text-lg font-semibold text-charcoal cursor-pointer list-none">
+            <span data-i18n="faq4Q">Which languages are sessions conducted in?</span>
+            <span class="w-7 h-7 rounded-full bg-creamDark text-terracotta flex items-center justify-center text-sm font-bold shrink-0 group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pt-3 border-t border-charcoal/10 text-sm text-muted leading-relaxed" data-i18n="faq4A">
+            Mrs M is fluent in both isiZulu and English. You are welcome to express yourself in whichever language feels most natural and comfortable for your heart.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
        8. CONTACT & FOOTER
   ========================================================== -->
   <section id="contact" class="py-16 md:py-24 bg-charcoal text-cream">
@@ -784,7 +849,7 @@
       </h2>
 
       <p class="mt-4 text-base text-cream/80 max-w-xl mx-auto" data-i18n="contactSub">
-        Reserve your preferred date and time online or call directly to schedule a confidential consultation in Claridge Pietermaritzburg (New Development) or online.
+        Reserve your preferred date and time online or call directly to schedule a confidential consultation in Claridge, Pietermaritzburg or online.
       </p>
 
       <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4 max-w-xl mx-auto">
@@ -820,7 +885,7 @@
         </div>
         <div>
           <p class="font-semibold text-cream" data-i18n="footerLocTitle">Location</p>
-          <p class="mt-1 text-xs" data-i18n="footerLoc">Pietermaritzburg, KwaZulu-Natal &amp; Online Nationwide</p>
+          <p class="mt-1 text-xs" data-i18n="footerLoc">Claridge, Pietermaritzburg (New Development) &amp; Online Nationwide</p>
         </div>
       </div>
 
@@ -991,7 +1056,7 @@
           <textarea
             id="bookNotes"
             rows="2"
-            placeholder="In-person (PMB) or Online, or any brief context..."
+            placeholder="In-person (Claridge, PMB) or Online, or any brief context..."
             class="w-full px-4 py-2.5 rounded-xl bg-white border border-charcoal/20 text-sm text-charcoal focus:outline-none focus:border-terracotta"
           ></textarea>
         </div>
@@ -1059,7 +1124,7 @@
   </div>
 
   <!-- =========================================================
-       10. MRS M ADMIN DASHBOARD MODAL (PIN PROTECTED)
+       10. MRS M ADMIN DASHBOARD MODAL (SUPABASE JWT AUTHENTICATED)
   ========================================================== -->
   <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-5 bg-charcoal/85 backdrop-blur-xs overflow-y-auto" onclick="closeAdminModal()">
     <div class="relative w-full max-w-2xl rounded-3xl bg-cream border border-charcoal/15 shadow-2xl p-6 sm:p-8 my-auto text-charcoal" onclick="event.stopPropagation()">
@@ -1068,41 +1133,86 @@
           <span class="text-[11px] font-bold uppercase tracking-widest text-terracotta">Practitioner Portal</span>
           <h3 class="font-serif text-2xl font-bold text-charcoal">Mrs M Booking Manager</h3>
         </div>
-        <button type="button" onclick="closeAdminModal()" class="w-9 h-9 rounded-full bg-creamDark hover:bg-charcoal hover:text-cream flex items-center justify-center text-sm font-bold transition-colors">
-          ✕
-        </button>
+        <div class="flex items-center gap-2">
+          <button type="button" id="adminLogoutBtn" onclick="logoutAdminDashboard()" class="hidden px-3 py-1.5 rounded-full bg-creamDark hover:bg-terracotta hover:text-cream text-xs font-semibold transition-colors cursor-pointer">
+            Sign Out
+          </button>
+          <button type="button" onclick="closeAdminModal()" class="w-9 h-9 rounded-full bg-creamDark hover:bg-charcoal hover:text-cream flex items-center justify-center text-sm font-bold transition-colors">
+            ✕
+          </button>
+        </div>
       </div>
 
-      <!-- PIN Login View -->
-      <div id="adminPinGate" class="py-8 max-w-xs mx-auto text-center space-y-4">
-        <p class="text-xs text-muted">Enter Mrs M's 4-digit Admin PIN to manage booking requests and deposit confirmations.</p>
-        <input
-          type="password"
-          id="adminPinInput"
-          maxlength="6"
-          inputmode="numeric"
-          placeholder="••••"
-          onkeydown="if(event.key==='Enter'){unlockAdminDashboard();}"
-          class="w-full text-center tracking-[0.5em] text-xl font-bold px-4 py-3 rounded-xl bg-white border border-charcoal/20 focus:outline-none focus:border-terracotta"
-        />
-        <p id="adminPinError" class="hidden text-xs text-terracotta font-semibold">Incorrect PIN. Please try again.</p>
-        <button type="button" onclick="unlockAdminDashboard()" class="w-full py-3.5 rounded-full bg-forest hover:bg-forestLight text-cream text-xs font-bold uppercase tracking-wider cursor-pointer">
-          Unlock Dashboard
+      <!-- Supabase Email & Password Auth Gate (Zero Hardcoded Credentials) -->
+      <form id="adminAuthGate" onsubmit="loginAdminDashboard(event)" class="py-7 max-w-sm mx-auto space-y-4">
+        <div class="text-center">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-forest/10 text-forest text-[11px] font-bold uppercase tracking-wider">
+            🔒 Protected by Supabase Auth
+          </span>
+          <p class="mt-2 text-xs text-muted">Sign in with Mrs M's practitioner email and password to manage bookings and availability.</p>
+        </div>
+
+        <div>
+          <label for="adminEmailInput" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-1">Admin Email</label>
+          <input
+            type="email"
+            id="adminEmailInput"
+            required
+            value="relationship-building-with-mrsm@outlook.com"
+            class="w-full px-4 py-3 rounded-xl bg-white border border-charcoal/20 text-sm text-charcoal focus:outline-none focus:border-terracotta"
+          />
+        </div>
+
+        <div>
+          <label for="adminPasswordInput" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-1">Password</label>
+          <input
+            type="password"
+            id="adminPasswordInput"
+            required
+            placeholder="Enter password"
+            class="w-full px-4 py-3 rounded-xl bg-white border border-charcoal/20 text-sm text-charcoal focus:outline-none focus:border-terracotta"
+          />
+        </div>
+
+        <p id="adminAuthError" class="hidden text-xs text-terracotta font-semibold text-center"></p>
+
+        <button type="submit" id="adminLoginSubmitBtn" class="w-full py-3.5 rounded-full bg-forest hover:bg-forestLight text-cream text-xs font-bold uppercase tracking-wider shadow-sm cursor-pointer">
+          Sign In to Booking Manager
         </button>
-      </div>
+      </form>
 
       <!-- Authenticated Admin Dashboard View -->
       <div id="adminDashboardContent" class="hidden mt-5 space-y-4">
+        <!-- Quick Practice Stats Bar -->
+        <div id="adminStatsBar" class="grid grid-cols-3 gap-2.5">
+          <div class="p-3 rounded-2xl bg-white border border-charcoal/10 text-center">
+            <span class="block text-lg font-serif font-bold text-ochre" id="statPendingCount">0</span>
+            <span class="block text-[10px] font-bold uppercase tracking-wider text-muted">Pending Deposit</span>
+          </div>
+          <div class="p-3 rounded-2xl bg-white border border-charcoal/10 text-center">
+            <span class="block text-lg font-serif font-bold text-forest" id="statConfirmedCount">0</span>
+            <span class="block text-[10px] font-bold uppercase tracking-wider text-muted">Confirmed</span>
+          </div>
+          <div class="p-3 rounded-2xl bg-white border border-charcoal/10 text-center">
+            <span class="block text-lg font-serif font-bold text-terracotta" id="statRatioText">0 / 0</span>
+            <span class="block text-[10px] font-bold uppercase tracking-wider text-muted">Couple / Solo</span>
+          </div>
+        </div>
+
+        <!-- Filter Tabs & Block Date Toggle -->
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex gap-2">
-            <button type="button" onclick="setAdminFilter('pending')" id="filterPendingBtn" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-terracotta text-cream">
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" onclick="setAdminFilter('pending')" id="filterPendingBtn" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-terracotta text-cream cursor-pointer">
               Pending Deposit
             </button>
-            <button type="button" onclick="setAdminFilter('confirmed')" id="filterConfirmedBtn" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-creamDark text-charcoal">
+            <button type="button" onclick="setAdminFilter('confirmed')" id="filterConfirmedBtn" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-creamDark text-charcoal cursor-pointer">
               Confirmed
             </button>
-            <button type="button" onclick="setAdminFilter('all')" id="filterAllBtn" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-creamDark text-charcoal">
+            <button type="button" onclick="setAdminFilter('all')" id="filterAllBtn" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-creamDark text-charcoal cursor-pointer">
               All
+            </button>
+            <button type="button" onclick="setAdminFilter('leave')" id="filterLeaveBtn" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-creamDark text-charcoal cursor-pointer">
+              🗓️ Block Date / Leave
             </button>
           </div>
 
@@ -1111,7 +1221,23 @@
           </button>
         </div>
 
-        <div id="adminBookingsList" class="space-y-3 max-h-[60vh] overflow-y-auto pr-1">
+        <!-- Block Date / Leave Panel -->
+        <div id="adminLeavePanel" class="hidden p-4 rounded-2xl bg-white border border-charcoal/15 space-y-3">
+          <div>
+            <h4 class="font-serif text-base font-bold text-charcoal">Block Off a Date or Time Slot (Leave / Event)</h4>
+            <p class="text-xs text-muted">Mark a specific date as unavailable so clients cannot book while you are away or speaking at an event.</p>
+          </div>
+          <div class="grid sm:grid-cols-3 gap-2.5">
+            <input type="date" id="blockDateInput" class="px-3 py-2 rounded-xl bg-cream border border-charcoal/20 text-xs font-medium" />
+            <input type="text" id="blockReasonInput" placeholder="Reason (e.g. Conference / Leave)" class="px-3 py-2 rounded-xl bg-cream border border-charcoal/20 text-xs" />
+            <button type="button" onclick="blockFullDayInSupabase()" class="py-2 px-4 rounded-xl bg-charcoal hover:bg-terracotta text-cream text-xs font-bold transition-colors cursor-pointer">
+              Block Entire Date
+            </button>
+          </div>
+        </div>
+
+        <!-- Bookings List -->
+        <div id="adminBookingsList" class="space-y-3 max-h-[55vh] overflow-y-auto pr-1">
           <p class="text-center text-xs text-muted py-6">Loading bookings...</p>
         </div>
       </div>
@@ -1141,6 +1267,7 @@
         navCheckin: "30-Sec Check-In",
         navServices: "Services",
         navGallery: "Gallery",
+        navFaq: "FAQ",
         navContact: "Contact",
         navCta: "Book a Session",
         heroBadge: "Relationship Coach • Public Speaker",
@@ -1150,13 +1277,13 @@
         heroPrimaryCta: "Start 30-Sec Check-In",
         trustRating: "5.0 Google Rating",
         trustLang: "isiZulu & English Sessions",
-        trustMode: "In-Person (PMB) & Online",
+        trustMode: "In-Person (Claridge, PMB) & Online",
         heroCardSub: "Masters Candidate in Psychology • Educator",
         aboutPhotoTag: "Safe, Judgment-Free Dialogue",
         aboutPhotoCaption: "Guiding couples and individuals with warmth and depth.",
         aboutEyebrow: "Meet Your Coach",
         aboutTitle: "Academic depth paired with real-world South African warmth.",
-        aboutP1: "Thembeka Mchunu — affectionately known as Mrs M — brings together formal psychological knowlege and years of experience as an educator and public speaker. She understands the cultural, family, and emotional dynamics that shape modern South African relationships.",
+        aboutP1: "Thembeka Mchunu — affectionately known as Mrs M — brings together formal psychological knowledge and years of experience as an educator and public speaker. She understands the cultural, family, and emotional dynamics that shape modern South African relationships.",
         aboutP2: "Her sessions offer a calm, confidential space where couples and individuals can speak honestly, unpack painful patterns, and build practical communication tools that last.",
         qual1Title: "Masters Candidate in Psychology",
         qual1Sub: "Evidence-informed emotional & relational insight",
@@ -1229,13 +1356,13 @@
         reviewsTitle: "Trusted by Couples & Individuals",
         contactLangNote: "Sessions available in isiZulu & English",
         contactTitle: "Ready to take the next step?",
-        contactSub: "Reserve your preferred date and time online or call directly to schedule a confidential consultation in Pietermaritzburg or online.",
+        contactSub: "Reserve your preferred date and time online or call directly to schedule a confidential consultation in Claridge, Pietermaritzburg or online.",
         contactBook: "Book a Session",
         contactCall: "Call 084 416 2803",
         footerHoursTitle: "Session Availability",
         footerHours: "Mon–Fri: 15:00–18:00 • School Holidays: 08:00–15:00 • Sat & Sun: 09:00–14:00",
         footerLocTitle: "Location",
-        footerLoc: "Claridge Pietermaritzburg (New Development), KwaZulu-Natal & Online Nationwide",
+        footerLoc: "Claridge, Pietermaritzburg (New Development) & Online Nationwide",
         mobileCall: "Call 084 416 2803",
         mobileBook: "Book a Session",
         bookModalTitle: "Book a Session",
@@ -1253,7 +1380,18 @@
         depositNoticeTitle: "How WhatsApp Booking & Deposit Works",
         depositNoticeBody: "Submitting reserves your slot as Pending Deposit and opens WhatsApp directly to Mrs M (084 416 2803). She will share deposit details on WhatsApp and accept your booking once payment reflects.",
         bookSubmitBtn: "Book & Notify Mrs M on WhatsApp",
-        bookConfirmedBadge: "Slot Held — Pending Deposit"
+        bookConfirmedBadge: "Slot Held — Pending Deposit",
+        faqEyebrow: "Good to Know",
+        faqTitle: "Frequently Asked Questions",
+        faqSub: "Everything you need to know before reserving your session with Mrs M.",
+        faq1Q: "How does the booking & deposit process work?",
+        faq1A: "Select your preferred date and 1-hour time slot online to place a temporary hold on the calendar. WhatsApp will open directly to Mrs M with your details so she can share her deposit instructions. Once your deposit reflects, she confirms your booking and sends your official confirmation.",
+        faq2Q: "Are sessions available both in-person and online?",
+        faq2A: "Yes. In-person sessions are held in a calm, private setting in Claridge, Pietermaritzburg (New Development). If you live elsewhere in South Africa or abroad, virtual sessions are conducted via WhatsApp Video, Zoom, or Microsoft Teams.",
+        faq3Q: "Can I come alone first if my partner is hesitant?",
+        faq3A: "Absolutely. Many clients start with a Solo Session to gain personal clarity, heal from emotional strain, or learn healthier communication strategies before inviting their partner into a Couple Session.",
+        faq4Q: "Which languages are sessions conducted in?",
+        faq4A: "Mrs M is fluent in both isiZulu and English. You are welcome to express yourself in whichever language feels most natural and comfortable for your heart."
       },
       zu: {
         brandSub: "no-Mrs M • Thembeka Mchunu",
@@ -1261,6 +1399,7 @@
         navCheckin: "Ukuzihlola (30-Sec)",
         navServices: "Izinsiza",
         navGallery: "Izithombe",
+        navFaq: "Imibuzo Evamile",
         navContact: "Xhumana Naye",
         navCta: "Bhuka Isikhathi",
         heroBadge: "Umeluleki Wezobudlelwano • Isikhulumi",
@@ -1270,13 +1409,13 @@
         heroPrimaryCta: "Qala Ukuzihlola (30-Sec)",
         trustRating: "5.0 Ku-Google",
         trustLang: "Izikhathi ngesiZulu nesiNgisi",
-        trustMode: "E-PMB Naku-Online",
+        trustMode: "E-Claridge, PMB Naku-Online",
         heroCardSub: "Masters Candidate in Psychology • Uthisha",
         aboutPhotoTag: "Izingxoxo Eziphephile Nezingenakwahlulela",
         aboutPhotoCaption: "Ukweluleka izithandani nabantu ngabanye ngemfudumalo nangokujula.",
         aboutEyebrow: "Yazi Umeluleki Wakho",
         aboutTitle: "Ulwazi olunzulu lwezemfundo oluhlangene nemfudumalo yaseNingizimu Afrika.",
-        aboutP1: "U-Thembeka Mchunu — owaziwa kakhulu ngokuthi u-Mrs M — uhlanganisa imfundo ephakeme yezengqondo (Psychology) nesipiliyoni seminyaka enguthisha nesikhulumi somphakathi. Uyaziqonda izimo zamasiko, ezomndeni, nezomphefumulo ezithinta ubudlelwano namuhla.",
+        aboutP1: "U-Thembeka Mchunu — owaziwa kakhulu ngokuthi u-Mrs M — uhlanganisa ulwazi olujulile lwezengqondo (Psychology) nesipiliyoni seminyaka enguthisha nesikhulumi somphakathi. Uyaziqonda izimo zamasiko, ezomndeni, nezomphefumulo ezithinta ubudlelwano namuhla.",
         aboutP2: "Izikhathi zakhe zinikeza indawo ezolile neyimfihlo lapho izithandani nabantu ngabanye bengakhuluma ngokukhululeka, belaphe amanxeba adlule, futhi bafunde izindlela ezakhayo zokuxhumana.",
         qual1Title: "Masters Candidate in Psychology",
         qual1Sub: "Ukuqonda okujulile kwemizwa nobudlelwano",
@@ -1349,13 +1488,13 @@
         reviewsTitle: "Basethemba Abashadile Nabantu Ngabanye",
         contactLangNote: "Izikhathi zitholakala ngesiZulu nesiNgisi",
         contactTitle: "Usukulungele ukuthatha isinyathelo esilandelayo?",
-        contactSub: "Khetha usuku nesikhathi sakho ku-online noma ufone ukuze uhlele isikhathi e-Pietermaritzburg noma ku-Online.",
+        contactSub: "Khetha usuku nesikhathi sakho ku-online noma ufone ukuze uhlele isikhathi e-Claridge, Pietermaritzburg noma ku-Online.",
         contactBook: "Bhuka Isikhathi",
         contactCall: "Fonela 084 416 2803",
         footerHoursTitle: "Izikhathi Zokubhuka",
         footerHours: "Msombuluko–Lwesihlanu: 15:00–18:00 • Amaholide Esikole: 08:00–15:00 • Mgqibelo & Sonto: 09:00–14:00",
         footerLocTitle: "Indawo",
-        footerLoc: "Claridge Pietermaritzburg (New Development), KwaZulu-Natal Naku-Online Ezweni Lonke",
+        footerLoc: "Claridge, Pietermaritzburg (New Development) Naku-Online Ezweni Lonke",
         mobileCall: "Fonela 084 416 2803",
         mobileBook: "Bhuka Isikhathi",
         bookModalTitle: "Bhuka Isikhathi",
@@ -1373,7 +1512,18 @@
         depositNoticeTitle: "Indlela Yokubhuka Ne-Deposit Ku-WhatsApp",
         depositNoticeBody: "Uma uthumela, isikhathi sakho sibekwa njenge-Pending Deposit bese kuvuleka i-WhatsApp ku-Mrs M (084 416 2803). Uzothumela imininingwane yedeposit bese evuma ukubhuka kwakho uma usukhokhile.",
         bookSubmitBtn: "Bhuka Bese Wazisa U-Mrs M Ku-WhatsApp",
-        bookConfirmedBadge: "Isikhathi Sibekiwe — Kulindwe I-Deposit"
+        bookConfirmedBadge: "Isikhathi Sibekiwe — Kulindwe I-Deposit",
+        faqEyebrow: "Okubalulekile Ukukwazi",
+        faqTitle: "Imibuzo Evame Ukubuzwa (FAQ)",
+        faqSub: "Konke odinga ukukwazi ngaphambi kokubhuka isikhathi sakho no-Mrs M.",
+        faq1Q: "Isebenza kanjani indlela yokubhuka ne-deposit?",
+        faq1A: "Khetha usuku nesikhathi osifisayo ku-online ukuze kubekwe isikhathi sakho. Kuzovuleka i-WhatsApp eqonde ku-Mrs M nemininingwane yakho ukuze akuthumelele imininingwane yokukhokha i-deposit. Uma i-deposit isibonakala, uzoqinisekisa ukubhuka kwakho.",
+        faq2Q: "Ingabe izikhathi zitholakala ubuso nobuso kanye naku-online?",
+        faq2A: "Yebo. Izikhathi zobuso nobuso zibanjelwa endaweni ezolile neyimfihlo e-Claridge, Pietermaritzburg (New Development). Uma ukude noma uthanda uku-online, sisebenzisa i-WhatsApp Video, Zoom, noma i-Microsoft Teams.",
+        faq3Q: "Ngingeza ngedwa kuqala uma umlingani wami esangabaza?",
+        faq3A: "Impela. Abantu abaningi baqala nge-Solo Session ukuze bathole ukucaciseleka nokuphola kwangaphakathi ngaphambi kokumema umlingani wabo ku-Couple Session.",
+        faq4Q: "Izikhathi ziqhutshwa ngaziphi izilimi?",
+        faq4A: "U-Mrs M ukhuluma isiZulu nesiNgisi ngokukhululeka. Uyamukelekile ukukhuluma ngolimi olukukhululayo enhliziyweni yakho."
       }
     };
 
@@ -1401,13 +1551,15 @@
         }
       });
 
-      updateUrgencyLabel(document.getElementById('urgencySlider').value);
       if (!document.getElementById('checkResult').classList.contains('hidden')) {
         renderCheckInResult();
       }
+      if (!document.getElementById('bookingModal').classList.contains('hidden')) {
+        renderAvailableTimeSlots();
+      }
     }
 
-    /* 2. MOBILE NAV DRAWER */
+    /* 2. MOBILE MENU TOGGLE */
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     mobileMenuBtn.addEventListener('click', () => {
@@ -1417,31 +1569,50 @@
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
 
-    /* 3. SUPABASE LIVE BOOKING SYSTEM + WHATSAPP NOTIFICATION + MRS M ADMIN */
+    /* 3. SUPABASE LIVE BOOKING SYSTEM + WHATSAPP NOTIFICATION + SUPABASE JWT ADMIN */
     const SUPABASE_URL = 'https://henuozbzvyasggplzofs.supabase.co';
     const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_ObpbVygH1qC0i_Cd3VuwdQ__I03bh1A';
     const MRS_M_WHATSAPP = '27844162803';
     const MRS_M_EMAIL = 'relationship-building-with-mrsm@outlook.com';
-    const MRS_M_ADMIN_PIN = '2803';
+    const GOOGLE_REVIEW_LINK = 'https://www.google.com/search?q=Relationship+Building+with+Mrs+M+Pietermaritzburg';
 
     let lastCompletedBooking = null;
     let adminBookingsCache = [];
     let currentAdminFilter = 'pending';
 
-    function supabaseHeaders() {
-      return {
+    function supabaseHeaders(useAdminJwt = false) {
+      const headers = {
         'apikey': SUPABASE_PUBLISHABLE_KEY,
         'Content-Type': 'application/json',
         'Prefer': 'return=representation'
       };
+      if (useAdminJwt) {
+        const token = sessionStorage.getItem('mrsm_admin_jwt');
+        if (token) {
+          headers['Authorization'] = `Bearer ${token}`;
+        }
+      }
+      return headers;
     }
 
-    // Fetch live booked/pending slots for a specific date from Supabase
+    // Fetch live booked/pending slots (supports both secure RPC get_taken_slots & fallback table query)
     async function fetchBookedSlotsForDate(dateStr) {
       try {
+        const rpcRes = await fetch(`${SUPABASE_URL}/rest/v1/rpc/get_taken_slots`, {
+          method: 'POST',
+          headers: supabaseHeaders(false),
+          body: JSON.stringify({ target_date: dateStr })
+        });
+        if (rpcRes.ok) {
+          const rows = await rpcRes.json();
+          const map = {};
+          rows.forEach(r => { map[r.time_slot] = r.status; });
+          return map;
+        }
+
         const res = await fetch(
           `${SUPABASE_URL}/rest/v1/bookings?booking_date=eq.${encodeURIComponent(dateStr)}&status=in.(pending,confirmed)&select=time_slot,status`,
-          { headers: supabaseHeaders() }
+          { headers: supabaseHeaders(false) }
         );
         if (!res.ok) return {};
         const rows = await res.json();
@@ -1562,6 +1733,13 @@
       statusCaption.textContent = translations[currentLang].selectSlotPrompt;
       grid.innerHTML = '';
 
+      if (bookedMap['FULL_DAY_BLOCKED']) {
+        grid.innerHTML = `<div class="col-span-full p-4 rounded-xl bg-terracotta/10 border border-terracotta/25 text-center text-xs font-semibold text-terracotta">
+          Mrs M is unavailable on this date (Event / Leave). Please select another day.
+        </div>`;
+        return;
+      }
+
       for (let hr = startHour; hr < endHour; hr++) {
         const slotLabel = `${String(hr).padStart(2, '0')}:00 – ${String(hr + 1).padStart(2, '0')}:00`;
         const isBooked = Boolean(bookedMap[slotLabel]);
@@ -1599,17 +1777,15 @@
       const adminUrl = `${window.location.origin}${window.location.pathname}#admin`;
       const msg = [
         `Hello Mrs M! New Booking Request via Website:`,
+        `• Client: ${booking.full_name}`,
+        `• Type: ${booking.session_type}`,
+        `• Date: ${booking.booking_date}`,
+        `• Time: ${booking.time_slot}`,
+        `• Phone: ${booking.phone}`,
+        `• Email: ${booking.email}`,
+        booking.notes ? `• Notes: ${booking.notes}` : '',
         ``,
-        `• *Client:* ${booking.fullName}`,
-        `• *Session:* ${booking.sessionType}`,
-        `• *Date:* ${booking.date}`,
-        `• *Time Slot:* ${booking.timeSlot}`,
-        `• *Phone:* ${booking.clientPhone}`,
-        `• *Email:* ${booking.clientEmail}`,
-        booking.notes ? `• *Notes:* ${booking.notes}` : null,
-        ``,
-        `Status: *Pending Deposit*`,
-        `Manage / Accept Booking: ${adminUrl}`
+        `Status: Pending Deposit. Manage / Accept here: ${adminUrl}`
       ].filter(Boolean).join('\n');
 
       return `https://wa.me/${MRS_M_WHATSAPP}?text=${encodeURIComponent(msg)}`;
@@ -1622,7 +1798,7 @@
       const clientEmail = document.getElementById('bookClientEmail').value.trim();
       const clientPhone = document.getElementById('bookClientPhone').value.trim();
       const sessionType = document.getElementById('bookSessionType').value;
-      const dateStr = document.getElementById('bookDate').value;
+      const bookingDate = document.getElementById('bookDate').value;
       const timeSlot = document.getElementById('selectedTimeSlot').value;
       const notes = document.getElementById('bookNotes').value.trim();
 
@@ -1637,103 +1813,99 @@
       submitBtn.innerHTML = '<span>Reserving Slot...</span>';
 
       const bookingRecord = {
-        fullName,
-        clientEmail,
-        clientPhone,
-        sessionType,
-        date: dateStr,
-        timeSlot,
-        notes
+        full_name: fullName,
+        email: clientEmail,
+        phone: clientPhone,
+        session_type: sessionType,
+        booking_date: bookingDate,
+        time_slot: timeSlot,
+        notes: notes,
+        status: 'pending'
       };
-      lastCompletedBooking = bookingRecord;
-
-      const waUrl = buildMrsMWhatsAppLink(bookingRecord);
 
       try {
-        // Save pending booking to Supabase in ~0.3s
-        await fetch(`${SUPABASE_URL}/rest/v1/bookings`, {
+        const res = await fetch(`${SUPABASE_URL}/rest/v1/bookings`, {
           method: 'POST',
-          headers: supabaseHeaders(),
-          body: JSON.stringify({
-            full_name: fullName,
-            email: clientEmail,
-            phone: clientPhone,
-            session_type: sessionType,
-            booking_date: dateStr,
-            time_slot: timeSlot,
-            notes: notes || null,
-            status: 'pending'
-          })
+          headers: supabaseHeaders(false),
+          body: JSON.stringify(bookingRecord)
         });
+        if (!res.ok) {
+          console.warn('Supabase insert notice:', await res.text());
+        }
       } catch (err) {
-        console.warn('Supabase insert fallback:', err);
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalBtnHtml;
+        console.warn('Offline fallback notice:', err);
       }
 
-      // Show confirmation view + open WhatsApp directly to Mrs M
+      lastCompletedBooking = bookingRecord;
+      const waLink = buildMrsMWhatsAppLink(bookingRecord);
+
       document.getElementById('bookingForm').classList.add('hidden');
       document.getElementById('bookingConfirmation').classList.remove('hidden');
-      document.getElementById('confirmHeadline').textContent = `Slot Held for ${fullName}!`;
-      document.getElementById('confirmDetailsText').innerHTML = `
-        Your <strong>${sessionType}</strong> on <strong>${dateStr}</strong> at <strong>${timeSlot}</strong> is now held as <strong>Pending Deposit</strong>. Mrs M will share deposit details on WhatsApp and accept your booking once payment reflects.
-      `;
+      document.getElementById('confirmHeadline').textContent = `Slot Held for ${fullName}`;
+      document.getElementById('confirmDetailsText').textContent =
+        `${sessionType} on ${bookingDate} (${timeSlot}). Complete your booking on WhatsApp with Mrs M so she can share her deposit details and confirm your session.`;
+      document.getElementById('confirmWhatsAppBtn').href = waLink;
 
-      const waBtn = document.getElementById('confirmWhatsAppBtn');
-      waBtn.href = waUrl;
-      window.open(waUrl, '_blank', 'noopener');
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalBtnHtml;
+
+      window.open(waLink, '_blank', 'noopener');
     }
 
     function downloadICSInvite() {
       if (!lastCompletedBooking) return;
-      const { fullName, sessionType, date, timeSlot, notes } = lastCompletedBooking;
-      const [startPart, endPart] = timeSlot.split(' – ');
-      const dateClean = date.replace(/-/g, '');
-      const startClean = startPart.replace(':', '') + '00';
-      const endClean = endPart.replace(':', '') + '00';
+      const b = lastCompletedBooking;
+      const [startPart, endPart] = b.time_slot.split(' – ');
+      const dateCompact = b.booking_date.replace(/-/g, '');
+      const startCompact = `${dateCompact}T${startPart.replace(':', '')}00`;
+      const endCompact = `${dateCompact}T${endPart.replace(':', '')}00`;
 
       const icsContent = [
         'BEGIN:VCALENDAR',
         'VERSION:2.0',
         'PRODID:-//Relationship Building with Mrs M//Booking//EN',
         'BEGIN:VEVENT',
-        `UID:${Date.now()}@relationshipbuildingwithmrsm`,
-        `DTSTAMP:${dateClean}T080000Z`,
-        `DTSTART:${dateClean}T${startClean}`,
-        `DTEND:${dateClean}T${endClean}`,
-        `SUMMARY:${sessionType} — Mrs M (${fullName})`,
-        `DESCRIPTION:Client: ${fullName}\\nSession: ${sessionType}\\nNotes: ${notes || 'None'}`,
-        'LOCATION:Pietermaritzburg / Online',
+        `UID:mrsm-${Date.now()}@relationshipbuilding.co.za`,
+        `DTSTAMP:${dateCompact}T080000Z`,
+        `DTSTART:${startCompact}`,
+        `DTEND:${endCompact}`,
+        `SUMMARY:${b.session_type} — Relationship Building with Mrs M`,
+        `DESCRIPTION:Client: ${b.full_name}\\nPhone: ${b.phone}\\nEmail: ${b.email}\\nNotes: ${b.notes || 'None'}`,
+        'LOCATION:Claridge, Pietermaritzburg (New Development) / Online',
         'END:VEVENT',
         'END:VCALENDAR'
       ].join('\r\n');
 
       const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
-      const link = document.createElement('a');
-      link.href = URL.createObjectURL(blob);
-      link.download = `MrsM-Session-${dateClean}.ics`;
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `Mrs-M-Session-${b.booking_date}.ics`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
     }
 
-    /* 4. MRS M ADMIN PORTAL LOGIC (ACCEPT / DECLINE / RELEASE SLOTS) */
+    /* 4. MRS M ADMIN PORTAL LOGIC (SUPABASE JWT AUTH + STATS + 24H EXPIRY + LEAVE BLOCKER) */
     function openAdminModal() {
       const modal = document.getElementById('adminModal');
       modal.classList.remove('hidden');
       modal.classList.add('flex');
       document.body.style.overflow = 'hidden';
 
-      if (sessionStorage.getItem('mrsm_admin_unlocked') === 'true') {
-        document.getElementById('adminPinGate').classList.add('hidden');
+      const token = sessionStorage.getItem('mrsm_admin_jwt');
+      if (token) {
+        document.getElementById('adminAuthGate').classList.add('hidden');
         document.getElementById('adminDashboardContent').classList.remove('hidden');
+        document.getElementById('adminLogoutBtn').classList.remove('hidden');
         loadAdminBookings();
       } else {
-        document.getElementById('adminPinGate').classList.remove('hidden');
+        document.getElementById('adminAuthGate').classList.remove('hidden');
         document.getElementById('adminDashboardContent').classList.add('hidden');
-        document.getElementById('adminPinInput').value = '';
-        document.getElementById('adminPinError').classList.add('hidden');
+        document.getElementById('adminLogoutBtn').classList.add('hidden');
+        document.getElementById('adminPasswordInput').value = '';
+        document.getElementById('adminAuthError').classList.add('hidden');
       }
     }
 
@@ -1744,26 +1916,70 @@
       document.body.style.overflow = '';
     }
 
-    function unlockAdminDashboard() {
-      const entered = document.getElementById('adminPinInput').value.trim();
-      if (entered === MRS_M_ADMIN_PIN) {
-        sessionStorage.setItem('mrsm_admin_unlocked', 'true');
-        document.getElementById('adminPinGate').classList.add('hidden');
+    async function loginAdminDashboard(event) {
+      event.preventDefault();
+      const email = document.getElementById('adminEmailInput').value.trim();
+      const password = document.getElementById('adminPasswordInput').value;
+      const errEl = document.getElementById('adminAuthError');
+      const btn = document.getElementById('adminLoginSubmitBtn');
+
+      errEl.classList.add('hidden');
+      btn.disabled = true;
+      btn.textContent = 'Signing in...';
+
+      try {
+        const res = await fetch(`${SUPABASE_URL}/auth/v1/token?grant_type=password`, {
+          method: 'POST',
+          headers: {
+            'apikey': SUPABASE_PUBLISHABLE_KEY,
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify({ email, password })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.access_token) {
+          throw new Error(data.error_description || data.msg || 'Invalid email or password.');
+        }
+
+        sessionStorage.setItem('mrsm_admin_jwt', data.access_token);
+        document.getElementById('adminAuthGate').classList.add('hidden');
         document.getElementById('adminDashboardContent').classList.remove('hidden');
-        loadAdminBookings();
-      } else {
-        document.getElementById('adminPinError').classList.remove('hidden');
+        document.getElementById('adminLogoutBtn').classList.remove('hidden');
+        await loadAdminBookings();
+      } catch (err) {
+        errEl.textContent = err.message;
+        errEl.classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Sign In to Booking Manager';
       }
+    }
+
+    function logoutAdminDashboard() {
+      sessionStorage.removeItem('mrsm_admin_jwt');
+      document.getElementById('adminDashboardContent').classList.add('hidden');
+      document.getElementById('adminLogoutBtn').classList.add('hidden');
+      document.getElementById('adminAuthGate').classList.remove('hidden');
+      document.getElementById('adminPasswordInput').value = '';
     }
 
     function setAdminFilter(filter) {
       currentAdminFilter = filter;
-      ['pending', 'confirmed', 'all'].forEach(f => {
+      ['pending', 'confirmed', 'all', 'leave'].forEach(f => {
         const btn = document.getElementById(`filter${f.charAt(0).toUpperCase() + f.slice(1)}Btn`);
-        btn.className = f === filter
-          ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-terracotta text-cream'
-          : 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-creamDark text-charcoal';
+        if (btn) {
+          btn.className = f === filter
+            ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-terracotta text-cream cursor-pointer'
+            : 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-creamDark text-charcoal cursor-pointer';
+        }
       });
+
+      const leavePanel = document.getElementById('adminLeavePanel');
+      if (filter === 'leave') {
+        leavePanel.classList.remove('hidden');
+      } else {
+        leavePanel.classList.add('hidden');
+      }
       renderAdminBookingsList();
     }
 
@@ -1773,20 +1989,63 @@
       try {
         const res = await fetch(
           `${SUPABASE_URL}/rest/v1/bookings?select=*&order=booking_date.asc,time_slot.asc`,
-          { headers: supabaseHeaders() }
+          { headers: supabaseHeaders(true) }
         );
+        if (res.status === 401 || res.status === 403) {
+          logoutAdminDashboard();
+          throw new Error('Session expired. Please sign in again.');
+        }
         if (!res.ok) {
           const errText = await res.text();
           throw new Error(`${res.status}: ${errText}`);
         }
         adminBookingsCache = await res.json();
+        updateAdminStats();
         renderAdminBookingsList();
       } catch (err) {
         listEl.innerHTML = `<div class="p-4 rounded-2xl bg-terracotta/10 text-terracotta text-xs space-y-1">
-          <p class="font-bold">Supabase Connection Notice:</p>
+          <p class="font-bold">Supabase Notice:</p>
           <p>${err.message}</p>
-          <p class="text-charcoal/80 pt-1">Make sure you ran the <code>CREATE TABLE bookings</code> SQL query in your Supabase SQL Editor.</p>
         </div>`;
+      }
+    }
+
+    function updateAdminStats() {
+      const realBookings = adminBookingsCache.filter(b => b.time_slot !== 'FULL_DAY_BLOCKED');
+      const pendingCount = realBookings.filter(b => b.status === 'pending').length;
+      const confirmedCount = realBookings.filter(b => b.status === 'confirmed').length;
+      const coupleCount = realBookings.filter(b => (b.session_type || '').toLowerCase().includes('couple')).length;
+      const soloCount = realBookings.filter(b => (b.session_type || '').toLowerCase().includes('solo')).length;
+
+      document.getElementById('statPendingCount').textContent = pendingCount;
+      document.getElementById('statConfirmedCount').textContent = confirmedCount;
+      document.getElementById('statRatioText').textContent = `${coupleCount} / ${soloCount}`;
+    }
+
+    async function blockFullDayInSupabase() {
+      const blockDate = document.getElementById('blockDateInput').value;
+      const reason = document.getElementById('blockReasonInput').value.trim() || 'Blocked Date / Leave';
+      if (!blockDate) return;
+
+      try {
+        await fetch(`${SUPABASE_URL}/rest/v1/bookings`, {
+          method: 'POST',
+          headers: supabaseHeaders(true),
+          body: JSON.stringify({
+            full_name: `BLOCKED: ${reason}`,
+            email: MRS_M_EMAIL,
+            phone: '0844162803',
+            session_type: 'Blocked Date',
+            booking_date: blockDate,
+            time_slot: 'FULL_DAY_BLOCKED',
+            notes: reason,
+            status: 'confirmed'
+          })
+        });
+        document.getElementById('blockReasonInput').value = '';
+        await loadAdminBookings();
+      } catch (err) {
+        console.error('Block date error:', err);
       }
     }
 
@@ -1797,24 +2056,38 @@
       return digits;
     }
 
+    function isBookingOverdue24Hours(createdAtStr) {
+      if (!createdAtStr) return false;
+      const createdMs = new Date(createdAtStr).getTime();
+      return (Date.now() - createdMs) > 24 * 60 * 60 * 1000;
+    }
+
     function renderAdminBookingsList() {
       const listEl = document.getElementById('adminBookingsList');
       const filtered = adminBookingsCache.filter(b => {
+        if (currentAdminFilter === 'leave') return b.time_slot === 'FULL_DAY_BLOCKED';
+        if (b.time_slot === 'FULL_DAY_BLOCKED' && currentAdminFilter !== 'all') return false;
         if (currentAdminFilter === 'all') return true;
         return b.status === currentAdminFilter;
       });
 
       if (filtered.length === 0) {
-        listEl.innerHTML = `<p class="text-center text-xs text-muted py-8 bg-white rounded-2xl border border-charcoal/10">No ${currentAdminFilter === 'all' ? '' : currentAdminFilter} bookings found.</p>`;
+        const emptyLabel = currentAdminFilter === 'leave' ? 'blocked dates' : `${currentAdminFilter === 'all' ? '' : currentAdminFilter} bookings`;
+        listEl.innerHTML = `<p class="text-center text-xs text-muted py-8 bg-white rounded-2xl border border-charcoal/10">No ${emptyLabel} found.</p>`;
         return;
       }
 
       listEl.innerHTML = filtered.map(b => {
+        const isBlockedDay = b.time_slot === 'FULL_DAY_BLOCKED';
+        const overdue = b.status === 'pending' && isBookingOverdue24Hours(b.created_at);
         const clientWaDigits = formatClientWhatsAppNumber(b.phone);
+
         const confirmWaText = encodeURIComponent(
           `Hello ${b.full_name}, thank you for your deposit! Your ${b.session_type} with Mrs M on ${b.booking_date} at ${b.time_slot} is now CONFIRMED. Warm regards, Relationship Building with Mrs M.`
         );
-        const clientConfirmWaUrl = `https://wa.me/${clientWaDigits}?text=${confirmWaText}`;
+        const reviewWaText = encodeURIComponent(
+          `Hello ${b.full_name}, thank you for trusting Relationship Building with Mrs M! If our session blessed you, we would deeply appreciate a quick 5-star Google review here: ${GOOGLE_REVIEW_LINK}`
+        );
 
         const badgeClass = b.status === 'confirmed'
           ? 'bg-forest text-cream'
@@ -1823,25 +2096,32 @@
             : 'bg-ochre text-charcoal';
 
         return `
-          <div class="p-4 rounded-2xl bg-white border border-charcoal/15 shadow-2xs space-y-2.5">
+          <div class="p-4 rounded-2xl bg-white border ${overdue ? 'border-terracotta shadow-sm' : 'border-charcoal/15'} shadow-2xs space-y-2.5">
             <div class="flex flex-wrap items-start justify-between gap-2">
               <div>
-                <h4 class="font-serif text-base font-bold text-charcoal">${b.full_name}</h4>
-                <p class="text-xs font-semibold text-terracotta">${b.session_type} • ${b.booking_date} (${b.time_slot})</p>
+                <div class="flex items-center gap-2">
+                  <h4 class="font-serif text-base font-bold text-charcoal">${b.full_name}</h4>
+                  ${overdue ? `<span class="px-2 py-0.5 rounded-full bg-terracotta/15 text-terracotta text-[10px] font-bold">⏰ >24h Unpaid</span>` : ''}
+                </div>
+                <p class="text-xs font-semibold text-terracotta">
+                  ${isBlockedDay ? `Blocked Full Date • ${b.booking_date}` : `${b.session_type} • ${b.booking_date} (${b.time_slot})`}
+                </p>
               </div>
               <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider ${badgeClass}">
-                ${b.status}
+                ${isBlockedDay ? 'BLOCKED' : b.status}
               </span>
             </div>
 
-            <div class="text-xs text-muted flex flex-wrap gap-x-4 gap-y-1">
-              <span>📞 ${b.phone}</span>
-              <span>✉️ ${b.email}</span>
-              ${b.notes ? `<span class="w-full text-charcoal/80 italic">“${b.notes}”</span>` : ''}
-            </div>
+            ${!isBlockedDay ? `
+              <div class="text-xs text-muted flex flex-wrap gap-x-4 gap-y-1">
+                <span>📞 ${b.phone}</span>
+                <span>✉️ ${b.email}</span>
+                ${b.notes ? `<span class="w-full text-charcoal/80 italic">“${b.notes}”</span>` : ''}
+              </div>
+            ` : ''}
 
             <div class="pt-2 border-t border-charcoal/10 flex flex-wrap gap-2">
-              ${b.status !== 'confirmed' ? `
+              ${!isBlockedDay && b.status !== 'confirmed' ? `
                 <button type="button" onclick="updateBookingStatus('${b.id}', 'confirmed')" class="px-3.5 py-2 rounded-xl bg-forest hover:bg-forestLight text-cream text-xs font-bold cursor-pointer">
                   ✅ Accept (Deposit Paid)
                 </button>
@@ -1849,13 +2129,21 @@
 
               ${b.status !== 'declined' ? `
                 <button type="button" onclick="updateBookingStatus('${b.id}', 'declined')" class="px-3.5 py-2 rounded-xl bg-terracotta/15 hover:bg-terracotta hover:text-cream text-terracotta text-xs font-bold cursor-pointer">
-                  ✕ Decline &amp; Free Slot
+                  ${isBlockedDay ? '✕ Unblock Date' : (overdue ? '⏰ Release Expired Slot' : '✕ Decline & Free Slot')}
                 </button>
               ` : ''}
 
-              <a href="${clientConfirmWaUrl}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl border border-charcoal/20 hover:bg-creamDark text-charcoal text-xs font-semibold">
-                💬 WhatsApp Client
-              </a>
+              ${!isBlockedDay ? `
+                <a href="https://wa.me/${clientWaDigits}?text=${confirmWaText}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl border border-charcoal/20 hover:bg-creamDark text-charcoal text-xs font-semibold">
+                  💬 WhatsApp Client
+                </a>
+              ` : ''}
+
+              ${!isBlockedDay && b.status === 'confirmed' ? `
+                <a href="https://wa.me/${clientWaDigits}?text=${reviewWaText}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-ochre/20 hover:bg-ochre/35 text-charcoal text-xs font-semibold">
+                  ⭐ Request Review
+                </a>
+              ` : ''}
             </div>
           </div>
         `;
@@ -1866,7 +2154,7 @@
       try {
         await fetch(`${SUPABASE_URL}/rest/v1/bookings?id=eq.${encodeURIComponent(bookingId)}`, {
           method: 'PATCH',
-          headers: supabaseHeaders(),
+          headers: supabaseHeaders(true),
           body: JSON.stringify({ status: newStatus })
         });
         await loadAdminBookings();
