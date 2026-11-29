@@ -14,10 +14,6 @@
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    window.addEventListener('unhandledrejection', function (event) {
-      event.preventDefault();
-    });
-
     tailwind.config = {
       theme: {
         extend: {
@@ -1147,7 +1143,7 @@
         </div>
       </div>
 
-      <!-- Supabase Email & Password Auth Gate -->
+      <!-- Supabase Email & Password Auth Gate (Zero Hardcoded Credentials or Autofill) -->
       <form id="adminAuthGate" onsubmit="loginAdminDashboard(event)" class="py-7 max-w-sm mx-auto space-y-4">
         <div class="text-center">
           <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-forest/10 text-forest text-[11px] font-bold uppercase tracking-wider">
@@ -1586,7 +1582,6 @@
     let adminBookingsCache = [];
     let currentAdminFilter = 'pending';
     let activeRescheduleId = null;
-    let confirmDeleteId = null;
 
     function supabaseHeaders(useAdminJwt = false) {
       const headers = {
@@ -1965,7 +1960,6 @@
     function logoutAdminDashboard() {
       sessionStorage.removeItem('mrsm_admin_jwt');
       activeRescheduleId = null;
-      confirmDeleteId = null;
       document.getElementById('adminDashboardContent').classList.add('hidden');
       document.getElementById('adminLogoutBtn').classList.add('hidden');
       document.getElementById('adminAuthGate').classList.remove('hidden');
@@ -1976,7 +1970,6 @@
     function setAdminFilter(filter) {
       currentAdminFilter = filter;
       activeRescheduleId = null;
-      confirmDeleteId = null;
       ['pending', 'confirmed', 'all', 'leave'].forEach(f => {
         const btn = document.getElementById(`filter${f.charAt(0).toUpperCase() + f.slice(1)}Btn`);
         if (btn) {
@@ -2179,6 +2172,7 @@
           throw new Error(await res.text());
         }
 
+        // Open WhatsApp with pre-filled reschedule confirmation to the client
         const clientWaDigits = formatClientWhatsAppNumber(booking.phone);
         const statusPhrase = booking.status === 'confirmed'
           ? 'remains CONFIRMED'
@@ -2283,24 +2277,6 @@
                 </button>
               ` : ''}
 
-              ${b.status === 'declined' ? (
-                confirmDeleteId === b.id ? `
-                  <div class="inline-flex items-center gap-1.5 bg-terracotta/10 px-2.5 py-1 rounded-xl border border-terracotta/30">
-                    <span class="text-[11px] font-bold text-terracotta">Delete forever?</span>
-                    <button type="button" onclick="deleteBookingRecord('${b.id}')" class="px-2.5 py-1 rounded-lg bg-terracotta text-cream text-[11px] font-bold cursor-pointer">
-                      Yes, Delete
-                    </button>
-                    <button type="button" onclick="promptDeleteBooking(null)" class="px-2 py-1 rounded-lg bg-white text-charcoal text-[11px] font-semibold cursor-pointer">
-                      Cancel
-                    </button>
-                  </div>
-                ` : `
-                  <button type="button" onclick="promptDeleteBooking('${b.id}')" class="px-3.5 py-2 rounded-xl bg-charcoal/10 hover:bg-terracotta hover:text-cream text-charcoal text-xs font-bold transition-colors cursor-pointer">
-                    🗑️ Delete Permanently
-                  </button>
-                `
-              ) : ''}
-
               ${!isBlockedDay ? `
                 <a href="https://wa.me/${clientWaDigits}?text=${confirmWaText}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl border border-charcoal/20 hover:bg-creamDark text-charcoal text-xs font-semibold">
                   💬 WhatsApp Client
@@ -2383,27 +2359,6 @@
         await loadAdminBookings();
       } catch (err) {
         console.error('Status update error:', err);
-      }
-    }
-
-    function promptDeleteBooking(bookingId) {
-      confirmDeleteId = bookingId;
-      renderAdminBookingsList();
-    }
-
-    async function deleteBookingRecord(bookingId) {
-      try {
-        const res = await fetch(`${SUPABASE_URL}/rest/v1/bookings?id=eq.${encodeURIComponent(bookingId)}`, {
-          method: 'DELETE',
-          headers: supabaseHeaders(true)
-        });
-        if (!res.ok) {
-          throw new Error(await res.text());
-        }
-        confirmDeleteId = null;
-        await loadAdminBookings();
-      } catch (err) {
-        console.error('Delete booking error:', err);
       }
     }
 
